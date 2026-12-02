@@ -50,3 +50,15 @@ Keep those credits if you reuse the images. CC BY and CC BY-SA require attributi
 
 To change which photo a product uses, edit the `productImages` map near the bottom of `src/data/mockData.js`.
 Products with no photo fall back to the gray placeholder box.
+
+## Live site (GitHub Pages)
+https://normichii.github.io/BIS375WebsiteDemo/
+
+To publish your latest changes, run:
+
+```bash
+npm run deploy
+```
+
+This builds the site and pushes it to the `gh-pages` branch, which GitHub Pages serves.
+It usually updates within a minute or two. Commit and push your source changes to `main` separately.
